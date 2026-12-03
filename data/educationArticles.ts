@@ -45,6 +45,99 @@ export type EducationArticle = {
 
 export const educationArticles: EducationArticle[] = [
   {
+    id: "article-soil-living-foundation",
+    slug: "soil-living-foundation",
+    title: "Soil: The Living Foundation Beneath Our Feet",
+    subtitle:
+      "Discover the underground connections between living organisms, plant roots, water, and the places we care for.",
+    description:
+      "Learn how soil functions as a living ecosystem, why its structure matters, and how students can observe and protect the ground beneath their school and community.",
+    category: "Biodiversity",
+    difficulty: "Beginner",
+    author: "Give Earth a Smile Education Team",
+    authorRole: "Conservation Education",
+    publishedDate: "December 2026",
+    readingTime: 4,
+    coverImage: "/images/education/biodiversity.jpg",
+    featured: false,
+    tags: [
+      "Soil Health",
+      "Biodiversity",
+      "Conservation",
+      "Student Action",
+    ],
+    sections: [
+      {
+        id: "soil-as-an-ecosystem",
+        title: "More Than the Ground We Walk On",
+        paragraphs: [
+          "A garden bed may look still, but much of its activity happens out of sight. Soil contains mineral particles, organic matter, air, water, and living organisms. These parts interact, creating an environment that supports plants and connects the surface with life belowground.",
+          "Soil organisms include bacteria, fungi, and many kinds of small animals. Some help break down dead plant material, while others feed on organisms within the soil food web. Their activities help cycle nutrients and sustain life above the surface. Soil biodiversity includes this variety of organisms and the relationships among them.",
+        ],
+        keyPoints: [
+          "Soil contains both living organisms and nonliving materials.",
+          "Decomposition and feeding relationships help nutrients cycle.",
+          "Belowground biodiversity supports the wider ecosystem.",
+        ],
+      },
+      {
+        id: "soil-structure-and-water",
+        title: "Why the Spaces Between Particles Matter",
+        paragraphs: [
+          "The arrangement of soil particles affects how soil functions. Small clumps called aggregates and the spaces between them create routes for air, water, and roots. Texture describes the proportions of sand, silt, and clay; structure describes how particles are arranged. Two patches of ground can therefore behave differently even when they contain similar materials.",
+          "Compaction squeezes soil particles closer together and can reduce the spaces available for water and roots. Bare ground can also be vulnerable to erosion as wind or moving water carries particles away. Protecting soil means considering its physical condition as well as the plants growing in it.",
+        ],
+        keyPoints: [
+          "Soil texture and soil structure describe different properties.",
+          "Pore spaces provide room for air, water, and root growth.",
+          "Compaction and erosion can interfere with soil functions.",
+        ],
+      },
+      {
+        id: "protecting-soil-habitat",
+        title: "Care for Soil as a Habitat",
+        paragraphs: [
+          "Soil conservation often begins with protecting the conditions that soil organisms need. Keeping suitable plant cover, maintaining living roots, supporting plant diversity, and reducing unnecessary disturbance can help. The right approach depends on the site: a school garden, a farm, and a natural habitat have different uses and management needs.",
+          "On school grounds, students might help keep foot traffic on established paths or work with staff on an approved planting area. A garden team could consider suitable surface cover and a maintenance plan. Adding fertilizer is not a substitute for understanding the soil; decisions about amendments should follow local advice and, where appropriate, soil testing.",
+        ],
+        keyPoints: [
+          "Plant cover and roots help maintain soil habitat.",
+          "Management choices should fit the site and its intended use.",
+          "Work with knowledgeable staff before changing soil or adding materials.",
+        ],
+      },
+      {
+        id: "student-soil-observation",
+        title: "Start With a School Soil Observation",
+        paragraphs: [
+          "With a teacher and permission from the grounds manager, compare two accessible areas, such as a planted bed and the edge of a frequently used path. Without disturbing the ground, record plant cover, exposed soil, fallen leaves, and signs of erosion. Note the recent weather and whether the areas differ in slope, shade, or use.",
+          "Treat these notes as observations, not a complete soil-health diagnosis. A darker color or a single visible animal cannot tell the whole story. Choose one question for follow-up, such as whether exposed ground changes after rain, and revisit the same locations. Use the findings to discuss a practical improvement with staff, documenting both what changed and what remains uncertain.",
+        ],
+        keyPoints: [
+          "Compare locations carefully and record differences in their surroundings.",
+          "Simple observations do not replace soil testing or expert assessment.",
+          "Repeat observations before drawing conclusions or proposing changes.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Soil is a living ecosystem with connections to plants, water, and wildlife.",
+      "Soil organisms contribute to decomposition and nutrient cycling.",
+      "Structure, cover, and disturbance influence how soil functions.",
+      "Students can support soil conservation through careful observation and collaboration.",
+    ],
+    discussionQuestions: [
+      "What living and nonliving parts might you find in the soil beneath a garden?",
+      "How could repeated foot traffic change the ground beside a school path?",
+      "What additional evidence would you need before deciding how to improve a patch of soil?",
+    ],
+    relatedArticleSlugs: [
+      "native-plants-stronger-ecosystems",
+      "protecting-local-biodiversity",
+      "stormwater-rain-gardens",
+    ],
+  },
+  {
     id: "article-light-pollution-wildlife",
     slug: "light-pollution-protecting-night",
     title: "Protecting the Night: Light Pollution and Wildlife",
